@@ -1,13 +1,12 @@
-
 const express = require('express');
-
 const app = express();
 
 app.get('/', (req, res) => {
     res.send(`
-        <h1>Welcome!</h1>
-        <p>Time ki tinadam, padukovadam health ki manchidhi.</p>
-        <p>My first Node.js cloud web page.</p>
+        <h1>Welcome to My Website!</h1>
+        <h2>Node.js Cloud Deployment</h2>
+        <p>Successfully hosted using Render.</p>
+        <p>Updated my first cloud application!</p>
     `);
 });
 
